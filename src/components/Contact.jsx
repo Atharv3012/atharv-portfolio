@@ -120,7 +120,7 @@ function Contact({ innerRef }) {
         <br />
 
         <a
-          href="https://drive.google.com/file/d/1cAxeKf27WA3XZNG533SYLM0ZTEUZbhPo/view"
+          href="https://drive.google.com/file/d/1tcKEX7eOS0v2M7BiSdLQg1kV9Vp8VWk8/view?usp=sharing"
           target="_blank"
           rel="noopener noreferrer"
           style={linkStyle}
