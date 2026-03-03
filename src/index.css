@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  color: #eaeaea;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+}
+
+.scroll-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+.logo-marquee {
+  overflow: hidden;
+  margin-top: 40px;
+  width: 100%;
+  position: relative;
+}
+
+.logo-marquee::before,
+.logo-marquee::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 120px;
+  height: 100%;
+  z-index: 2;
+}
+
+.logo-marquee::before {
+  left: 0;
+  background: linear-gradient(to right, #2a2a2a, transparent);
+}
+
+.logo-marquee::after {
+  right: 0;
+  background: linear-gradient(to left, #2a2a2a, transparent);
+}
+
+.logo-track {
+  display: flex;
+  gap: 80px;
+  animation: scroll 20s linear infinite;
+}
+
+.logo-track img {
+  height: 100px;
+  width: auto;
+  opacity: 0.7;
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 0 4px rgba(0,245,255,0.2));
+}
+
+.logo-track img:hover {
+  opacity: 1;
+  transform: scale(1.12);
+  filter: drop-shadow(0 0 8px #00f5ff)
+          drop-shadow(0 0 18px #00f5ff);
+}
+
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.quote-box {
+  margin-top: 30px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(0,245,255,0.25);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(0,245,255,0.15);
+  max-width: 420px;
+}
+
+.quote-title {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #00f5ff;
+  margin-bottom: 8px;
+  font-family: monospace;
+}
+
+.quote-text {
+  font-size: 15px;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+
+.hero-typing {
+  margin-top: 12px;
+  font-size: 22px;
+  font-weight: 500;
+  color: #00f5ff;
+  min-height: 28px;
+}
+
+.hero-typing span {
+  border-right: 2px solid #00f5ff;
+  padding-right: 5px;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-item::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #00f5ff;
+  transition: width 0.3s ease;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
